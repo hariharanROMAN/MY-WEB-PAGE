@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rainbow Stationery Shop</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+        }
+
+        header {
+            background: #ff6f61;
+            padding: 25px;
+            text-align: center;
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav {
+            background: #ff9f80;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        h2 {
+            color: #d84315;
+        }
+
+        .product-box {
+            background: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+            float: left;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .product-box:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        .product-img {
+            width: 150px;
+            height: 150px;
+            background: #ffe0b2;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #ff6f61;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            clear: both;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        ✏️ Rainbow Stationery Shop 🖍️
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Offers</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Our Popular Products</h2>
+
+        <div class="product-box">
+            <div class="product-img"></div>
+            <h3>Pens</h3>
+            <p>Color Gel Pens</p>
+            <b>₹40</b>
+        </div>
+
+        <div class="product-box">
+            <div class="product-img"></div>
+            <h3>Notebooks</h3>
+            <p>Premium Notebooks</p>
+            <b>₹60</b>
+        </div>
+
+        <div class="product-box">
+            <div class="product-img"></div>
+            <h3>Sketch Pens</h3>
+            <p>24 Color Set</p>
+            <b>₹120</b>
+        </div>
+
+        <div class="product-box">
+            <div class="product-img"></div>
+            <h3>Crayons</h3>
+            <p>Wax Crayons</p>
+            <b>₹30</b>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Rainbow Stationery Shop | Designed with ❤️
+    </footer>
+
+</body>
+</html>
